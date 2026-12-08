@@ -6,12 +6,15 @@ main:
   - title: "Research"
     url: /research/
 
-      #  - title: "Teaching"
-      #url: /teaching/    
+  - title: "Coursework"
+    url: /classes/
+
+  #  - title: "Teaching"
+  #url: /teaching/    
     
   - title: "Projects"
     url: /projects/
 
-  - title: "Writing"
-    url: /writing/
+  #- title: "Writing"
+  #  url: /writing/
 
