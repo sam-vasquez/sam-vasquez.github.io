@@ -12,7 +12,7 @@ I am a Research Assistant in [Benjamin Levine](https://levinegroup.org)'s
 theoretical chemistry group at Stony Brook University's [Institute for Advanced
 Computational Science](https://iacs.stonybrook.edu/). I completed a B.S. in
 Physics at Carnegie Mellon University in May 2023, and expect to submit a
-Master's thesis for completion of an M.A. in Physics in May 2027. I am prepared
+Master's thesis for completion of an M.A. in Physics in May 2027. I am preparing
 to begin a Ph.D. in Fall of 2027.
 
 I am interested in how the electrons in molecules respond to strong laser
